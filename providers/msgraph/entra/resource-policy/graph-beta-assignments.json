@@ -1,0 +1,91 @@
+{
+  "source": "Microsoft Graph beta admin/resourcePolicy/builtInDefinitions",
+  "version": "1.0.0",
+  "policies": [
+    {
+      "displayName": "Block AU-Scoped Role Assignments to Guest Users",
+      "uniqueName": "ms_catalog_block_au_scoped_role_assignments_to_guest_users",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block AU-Scoped Role Assignments to Guest Users",
+      "uniqueName": "ms_catalog_block_au_scoped_role_assignments_to_guest_users_2",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block protected app role assignments to external service principals",
+      "uniqueName": "ms_catalog_block_high_privilege_app_role_assignments_to_external_service_principals",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block Privileged Role Assignments to Guest Users",
+      "uniqueName": "ms_catalog_block_privileged_role_assignments_to_guest_users",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Require Minimum Two Owners at Role-Assignable Group Creation",
+      "uniqueName": "ms_catalog_minimum_two_owners_role_assignable_group",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block deletion of enabled Conditional Access policies",
+      "uniqueName": "ms_catalog_block_deletion_of_enabled_conditional_access_policies",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Enforce Break-Glass Account Exclusion in Conditional Access Policies",
+      "uniqueName": "ms_catalog_enforce_break_glass_account_exclusion_in_conditional_access_policies",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block Disabling Strong Password Policy on User Accounts",
+      "uniqueName": "ms_catalog_user_block_disabling_strong_password_policy",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block external senders on security-enabled groups",
+      "uniqueName": "ms_catalog_block_external_senders_on_security_enabled_groups",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block Guest Invitations to Unauthorized External Domains",
+      "uniqueName": "ms_catalog_block_guest_invitations_to_unauthorized_external_domains",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block guest owners of security-enabled groups",
+      "uniqueName": "ms_catalog_block_guest_owners_of_security_enabled_groups",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block service principals as group owners",
+      "uniqueName": "ms_catalog_block_service_principals_as_group_owners",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Require a department prefix for application names",
+      "uniqueName": "ms_catalog_enforce_application_name_prefix",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Require sponsor assignment on every guest invitation",
+      "uniqueName": "ms_catalog_require_sponsor_assignment_on_every_guest_invitation",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Restrict guest invitation permissions",
+      "uniqueName": "ms_catalog_restrict_guest_invitation_permissions",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block service principal assignments to highly privileged roles",
+      "uniqueName": "ms_catalog_block_service_principal_highly_privileged_role_assignment",
+      "version": "1.0.0"
+    },
+    {
+      "displayName": "Block service principal membership in highly privileged directory roles",
+      "uniqueName": "ms_catalog_block_service_principal_privileged_directory_role_membership",
+      "version": "1.0.0"
+    }
+  ]
+}
