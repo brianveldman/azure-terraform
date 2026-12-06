@@ -20,6 +20,8 @@ Welcome on my page, my name is Brian Veldman, I created this repository for my p
  - [Deploy Microsoft Entra ID - Export Configuration to local JSON](https://github.com/brianveldman/azure-terraform/blob/main/providers/msgraph/entra/export-authorization-policy/main.tf)
  - [Deploy Microsoft Intune - Device Configuration](https://github.com/brianveldman/azure-terraform/blob/main/providers/msgraph/intune/deviceconfiguration/defender/main.tf)
  - [Deploy Microsoft Teams - New Team](https://github.com/brianveldman/azure-terraform/blob/main/providers/msgraph/teams/create-teams/main.tf)
+ - [Deploy Microsoft Entra ID - Resource Policy - Using builtin assignment](https://github.com/brianveldman/azure-terraform/blob/main/providers/msgraph/entra/resource-policy/main.tf)
+ - [Deploy Microsoft Entra ID - Resource Policy - Using custom policy definition and assignment](https://github.com/brianveldman/azure-terraform/blob/main/providers/msgraph/entra/resource-policy-custom/main.tf)
    
 ## Azure Verified Modules
  - [Deploy Azure Automation Account with Terraform](https://github.com/brianveldman/azure-terraform/blob/main/Getting%20Started/Azure%20Verified%20Modules/main.tf)
