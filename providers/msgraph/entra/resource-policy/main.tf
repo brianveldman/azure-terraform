@@ -12,7 +12,7 @@ resource "msgraph_resource_action" "block_ca_policies_deletion" {
     uniqueName      = "Block_CA_Policies_Deletion"
     isEnabled       = true
     scope           = "/"
-    enforcementMode = "Enforce"
+    enforcementMode = "doNotEnforce"
 
     assignedPolicy = {
       "@odata.type"    = "#microsoft.graph.policyDefinitionReference"
